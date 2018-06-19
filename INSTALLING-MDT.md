@@ -1,3 +1,4 @@
-In this page ill be going through on how to install MDT on Server 2016. The MDT/PXE is joined to a Domain where ADDC is being used. 
+In this page ill be going through on how to install MDT on Server 2016. The MDT/PXE is joined to a Domain where ADDC is being used. I'll be using this site to install MDT https://www.petri.com/deploy-windows-10-using-mdt-wds-part-1-create-mdt-deployment-share But using the latest versions of the files needed 
 
-First download the latest Microsoft Deployment Toolkit here: https://docs.microsoft.com/en-us/sccm/mdt/ it should be under Download MDT
+First download the latest Microsoft Deployment Toolkit here: https://docs.microsoft.com/en-us/sccm/mdt/ it should be under Download MDT. Download the latest Windows 10 ADK here https://docs.microsoft.com/en-us/windows-hardware/get-started/adk-install The files I downloaded are MDT Version 8450 x64 and Windows 10 ADK 1803. You will also need to download the Windows 10 Entrprise ISO here https://www.microsoft.com/en-us/evalcenter/evaluate-windows-10-enterprise since you will need a Windows ISO with the .wim file.
+
