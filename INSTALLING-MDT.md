@@ -4,3 +4,5 @@ First download the latest Microsoft Deployment Toolkit here: https://docs.micros
 
 The first thing I installed was the Windows 10 ADK 1803. I used the defaults until you get to the window where you select the features you want. The features I chose was the Deployment Tools, Windows Preinstallation Environment, and User State Migration Tool (USMT). This ADK might take a while to install. 
 
+After the ADK installed I installed the MDT which is really fast to install and that's pretty much it. You've just installed MDT. 
+
